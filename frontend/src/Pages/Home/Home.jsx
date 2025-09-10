@@ -53,7 +53,7 @@ const Home = () => {
               marginTop: "1rem",
             }}
           >
-            Your App Name
+            Tulasi Url Shortener
           </Title>
 
           <Text
